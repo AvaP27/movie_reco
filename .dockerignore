@@ -1,0 +1,36 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+
+# Databases (generated at runtime – do NOT ship)
+*.db
+data/*.db
+
+# Ignore large raw datasets
+data/movies_big.dat
+data/movie_ratings_big.dat
+
+# Dev / test scripts
+backend/test_sql.py
+make_small_dataset.py
+
+# Node / frontend (if any)
+node_modules/
+dist/
+build/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Docker
+docker-compose.yml

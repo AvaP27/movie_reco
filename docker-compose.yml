@@ -1,0 +1,12 @@
+services:
+  app:
+    container_name: movie-recommender-app
+    build: .
+    ports:
+      - "8000:8000"   # FastAPI backend
+      - "8501:8501"   # Streamlit frontend
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data   # Persist database between runs
+    restart: unless-stopped

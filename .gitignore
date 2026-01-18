@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Ignore large raw datasets
+data/movies_big.dat
+data/movie_ratings_big.dat
+make_small_dataset.py
+
+# Databases & embeddings
+*.db
+data/*.db
+
+# Allow small demo datasets (explicit exceptions)
+!data/movies.dat
+!data/movie_ratings.dat
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
